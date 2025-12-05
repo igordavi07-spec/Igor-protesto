@@ -1,0 +1,5 @@
+{
+  "name": "Intimações Manager",
+  "description": "A focused tool for managing legal intimations by classifying records into Digital or Physical based on contact availability.",
+  "requestFramePermissions": []
+}
